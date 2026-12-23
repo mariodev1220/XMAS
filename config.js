@@ -4,5 +4,5 @@
 // x:  the official X link, e.g. "https://x.com/..." (leave "" while TBA)
 window.CONFIG = {
   ca: "",
-  x: ""
+  x: "https://x.com/thexmasmeme"
 };
