@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XMAS ($XMAS) — Midnight Poster Wall, Christmas Eve Edition</title>
+<meta name="description" content="X + Christmas = XMAS. The X put on a Santa hat and refused to log off. Fan-made meme token poster wall on Solana.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- ============ POSTER 00: HERO ============ -->
+<header class="poster hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <p class="kicker"><span class="sq"></span>WHEATPASTED ON THE TIMELINE · DEC 24 · 11:59 PM</p>
+      <h1 class="mega">
+        <span class="l1"><span class="red">X</span>MAS</span>
+        <span class="l2 neon">NEVER LOGS OFF</span>
+      </h1>
+      <p class="hero-sub">X + Christmas = <b>$XMAS</b>. The logo found a Santa hat at 11:58 PM, put it on, and ghosted every gift under the tree. It's Christmas Eve. It's snowing sideways. We're still scrolling.</p>
+      <div class="cta-cluster" id="heroCta">
+        <a class="btn btn-buy" data-act="buy" href="#" target="_blank" rel="noopener">BUY ON PUMP.FUN <span class="arr">↗</span></a>
+        <a class="btn btn-chart" data-act="chart" href="#" target="_blank" rel="noopener">CHART</a>
+        <a class="btn btn-x" data-act="x" href="#" target="_blank" rel="noopener">X</a>
+        <div class="ca-block">
+          <span class="ca-label">CA</span>
+          <span class="ca-val" data-ca>TBA</span>
+          <button class="btn btn-copy" data-act="copy" type="button">COPY</button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="tape tape-tl" aria-hidden="true"></div>
+      <div class="tape tape-br" aria-hidden="true"></div>
+      <img class="hero-logo" src="assets/img/logo.webp" width="400" height="400" alt="The white X logo wearing a red and white Santa hat on a snowy charcoal night">
+      <button class="sticker sticker-quip" id="quip" type="button" aria-live="polite">
+        <span class="sticker-k">X SAYS (TAP)</span>
+        <span class="sticker-t" id="quipText">santa who? i'm busy scrolling.</span>
+      </button>
+      <span class="stamp stamp-hero" aria-hidden="true">STILL<br>ONLINE</span>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <button class="btn btn-blizz" id="blizz" type="button" aria-pressed="false">BLIZZARD: LIGHT ❄</button>
+    <a class="scroll-hint" href="#posters">SCROLL DOWN THE WALL ↓</a>
+  </div>
+</header>
+
+<!-- ============ POSTER 01-05: ART BREAKS + SLOGANS ============ -->
+<main id="posters">
+  <section class="break break-r" id="p1">
+    <div class="break-art"><img src="assets/img/scene-1-rooftop.webp" width="1280" height="720" loading="lazy" alt="The Santa-hat X standing on a snowy rooftop at midnight scrolling a phone, gifts ignored"></div>
+    <div class="break-copy">
+      <span class="pnum">POSTER 01 / 05</span>
+      <h2 class="slogan">GIFTS CAN<br>WAIT.<br><span class="red">THE FEED</span><br>CAN'T.</h2>
+      <p>Rooftop, midnight, snowstorm. Every present still wrapped, every wrapping paper still folded. X checked the timeline "for one second" at 9 PM. It's now tomorrow.</p>
+      <button class="tag" type="button" data-tag>one more scroll</button>
+    </div>
+  </section>
+
+  <section class="break break-l invert" id="p2">
+    <div class="break-art"><img src="assets/img/scene-2-wrapping.webp" width="1280" height="720" loading="lazy" alt="The Santa-hat X buried in wrapping paper and gifts, still scrolling a phone at midnight"></div>
+    <div class="break-copy">
+      <span class="pnum">POSTER 02 / 05</span>
+      <h2 class="slogan">BURIED IN<br>WRAPPING<br>PAPER.<br><span class="out">STILL<br>REFRESHING.</span></h2>
+      <p>Clock says midnight. Pile says "please open us". X says nothing, because X is reading a 40-post thread about whether snow counts as liquidity.</p>
+      <button class="tag tag-dark" type="button" data-tag>touch grass? never heard of it</button>
+    </div>
+  </section>
+
+  <div class="rules-band" aria-hidden="true">
+    <span>NO SLEEP</span><span class="dot">✕</span><span>NO GRASS</span><span class="dot">✕</span><span>NO LOGGING OFF</span><span class="dot">✕</span><span>HAT STAYS ON</span>
+  </div>
+
+  <section class="break break-r" id="p3">
+    <div class="break-art"><img src="assets/img/scene-3-snowball.webp" width="1280" height="720" loading="lazy" alt="The Santa-hat X throwing a giant snowball at grumpy bears on a snowy street"></div>
+    <div class="break-copy">
+      <span class="pnum">POSTER 03 / 05</span>
+      <h2 class="slogan">BEARS<br>BROUGHT<br>SCARVES.<br><span class="red">X BROUGHT</span><br>SNOWBALLS.</h2>
+      <p>The bears showed up grumpy, scarfed, and ready to fade Christmas. X answered with one snowball the size of a sleigh. Nobody faded anything after that.</p>
+      <button class="tag" type="button" data-tag>bears got frosted</button>
+    </div>
+  </section>
+
+  <section class="break break-l" id="p4">
+    <div class="break-art"><img src="assets/img/scene-4-moon.webp" width="1280" height="720" loading="lazy" alt="The Santa-hat X riding a candy-cane rocket toward a huge full moon"></div>
+    <div class="break-copy">
+      <span class="pnum">POSTER 04 / 05</span>
+      <h2 class="slogan">SLEIGH?<br>PLEASE.<br><span class="red">CANDY-CANE</span><br>ROCKET.</h2>
+      <p>Santa has reindeer. X strapped a candy cane to a rocket, lit it, and left gifts tumbling out the back. Destination: the moon, then the replies.</p>
+      <button class="tag" type="button" data-tag>send it, it's christmas</button>
+    </div>
+  </section>
+
+  <section class="break break-r invert" id="p5">
+    <div class="break-art"><img src="assets/img/scene-5-party.webp" width="1280" height="720" loading="lazy" alt="The Santa-hat X raising hot cocoa at a rooftop fire with penguins, snowmen and a reindeer"></div>
+    <div class="break-copy">
+      <span class="pnum">POSTER 05 / 05</span>
+      <h2 class="slogan">3 AM<br>ROOFTOP<br>COCOA.<br><span class="out">PHONE STILL</span><br>IN HAND.</h2>
+      <p>Penguins in tiny hats, snowmen, one reindeer who definitely wandered off the sleigh. Everyone's toasting. X is toasting and refreshing. Multitasking.</p>
+      <button class="tag tag-dark" type="button" data-tag>cheers, degens</button>
+    </div>
+  </section>
+</main>
+
+<!-- ============ MANIFESTO: HOW TO BUY ============ -->
+<section class="manifesto" id="howto">
+  <div class="sec-head">
+    <span class="pnum">THE MANIFESTO</span>
+    <h2 class="sec-title">HOW TO GET<br><span class="red">$XMAS</span> BEFORE<br>SANTA DOES</h2>
+  </div>
+  <ol class="steps">
+    <li class="step"><span class="sn">01</span><div><h3>GET A WALLET</h3><p>Install a Solana wallet like Phantom or Solflare. Write down the seed phrase. No, not in the replies.</p></div></li>
+    <li class="step"><span class="sn">02</span><div><h3>FEED IT SOL</h3><p>Buy SOL on an exchange and send it to your wallet. Leave a little for fees, Santa tips are optional.</p></div></li>
+    <li class="step"><span class="sn">03</span><div><h3>HIT BUY</h3><p>Press <b>BUY ON PUMP.FUN</b>, paste the CA if asked, and swap SOL for <b>$XMAS</b>. Keep the hat on.</p>
+      <a class="btn btn-buy btn-sm" data-act="buy" href="#" target="_blank" rel="noopener">BUY ON PUMP.FUN ↗</a></div></li>
+    <li class="step"><span class="sn">04</span><div><h3>KEEP SCROLLING</h3><p>Hold, refresh, repeat. Gifts can wait. The timeline cannot. Merry XMAS.</p></div></li>
+  </ol>
+</section>
+
+<!-- ============ SPEC SHEET: TOKENOMICS ============ -->
+<section class="specs" id="tokenomics">
+  <div class="spec-sheet">
+    <div class="spec-top">
+      <h2 class="sec-title spec-title">TOKEN<br>SPECS</h2>
+      <span class="stamp stamp-spec">PUMP.FUN<br>DEFAULTS</span>
+    </div>
+    <dl class="spec-table">
+      <div><dt>NAME</dt><dd>XMAS</dd></div>
+      <div><dt>TICKER</dt><dd>$XMAS</dd></div>
+      <div><dt>CHAIN</dt><dd>SOLANA</dd></div>
+      <div><dt>LAUNCHPAD</dt><dd>PUMP.FUN</dd></div>
+      <div><dt>TOTAL SUPPLY</dt><dd>1,000,000,000</dd></div>
+      <div><dt>TAX</dt><dd>0 / 0</dd></div>
+      <div><dt>CONTRACT (CA)</dt><dd class="mono-ca" data-ca>TBA</dd></div>
+      <div><dt>OFFICIAL X</dt><dd data-x>TBA</dd></div>
+    </dl>
+    <p class="spec-note">* pump.fun defaults, not on-chain verified. Always double-check the CA before you ape.</p>
+    <div class="spec-cta">
+      <button class="btn btn-copy" data-act="copy" type="button">COPY CA</button>
+      <a class="btn btn-chart" data-act="chart" href="#" target="_blank" rel="noopener">CHART</a>
+      <a class="btn btn-x" data-act="x" href="#" target="_blank" rel="noopener">X</a>
+    </div>
+  </div>
+  <aside class="spec-aside">
+    <img src="assets/img/logo.webp" width="400" height="400" loading="lazy" alt="XMAS logo">
+    <p class="aside-line">printed at midnight.<br>pasted in a snowstorm.<br>nobody took the hat off.</p>
+  </aside>
+</section>
+
+<!-- ============ FOOTER / FINE PRINT ============ -->
+<footer class="fine">
+  <div class="fine-big">MERRY<br><span class="red">X</span>MAS</div>
+  <p class="fine-print"><b>FINE PRINT:</b> $XMAS is a fan-made meme token and a joke. Not affiliated with, endorsed by, or connected to X Corp., X (formerly Twitter), Santa Claus, the North Pole, Solana, or pump.fun. Crypto is risky; only spend what you can afford to lose, then go open one present.</p>
+  <p class="fine-end">© CHRISTMAS EVE · POSTED ILLEGALLY ON A SNOWY WALL · $XMAS</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
